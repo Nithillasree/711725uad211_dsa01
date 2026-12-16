@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T08:51:07Z",
+  "generated_at": "2026-12-16T08:54:11Z",
   "installation_id": "aca8b465-08a8-48bc-a516-0a52d7894e53",
   "integrity_flags": [],
-  "log_head_hash": "c64a70b25c1b4ba04649a2a20053b6784ff598b58fb22b7c2802f48ec7fb6fd2",
-  "log_head_seq": 20,
-  "previous_commit": "ad691181e073f0ad397ec752e5df252862585447",
-  "previous_snapshot_hash": "a7a845738bc961d71debd2b5d91efb3df14368d7358d706cdb1d5f350732c782",
+  "log_head_hash": "496de4180d5bd7f035d574e94aa7aad9a275551b4d3aa080019f7bafd0f91bdf",
+  "log_head_seq": 23,
+  "previous_commit": "3a9ede9be2f5a58787b51a371af476b22793932c",
+  "previous_snapshot_hash": "747a2377ace4f561307cf373c0c2f8ac3bc77343800ddcde1cb435f66a62ab30",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "7c4d840d-3217-4cff-82ca-e4f1054886a8",
+  "snapshot_id": "07bdb1c9-92ca-4f54-bc79-ffe936bf856c",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -27,6 +27,14 @@
       {
         "earned_at": "2026-12-16T08:51:04Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-16T08:52:13Z",
+        "id": "first_mastery"
+      },
+      {
+        "earned_at": "2026-12-16T08:54:08Z",
+        "id": "independent_thinker"
       }
     ],
     "modules": [
@@ -61,7 +69,7 @@
           },
           {
             "activity_id": "m1-doubling",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 1,
               "score": 1
@@ -198,9 +206,12 @@
           },
           {
             "activity_id": "m2-predict-reverse",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 1,
+              "score": 1
+            },
+            "passed": true
           },
           {
             "activity_id": "m2-valid-palindrome",
@@ -215,7 +226,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 0,
+        "activities_passed": 1,
         "activities_total": 12,
         "best_assessment": null,
         "module_id": "m2-pointers-window"
@@ -589,7 +600,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 76
+    "xp_total": 84
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
